@@ -15,7 +15,7 @@ defaults write -g NSMenuEnableActionImages -bool NO
 # Sequoia-era
 defaults write -g NSConvolutionOverride1 -float 9.0 && killall Finder
 
-# Catalia-era
+# Catalina-era
 defaults write -g NSConvolutionOverride1 -float 4.0 && killall Finder
 ```
 
