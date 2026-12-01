@@ -1,6 +1,14 @@
 # DarwinTweaks
 一些 macOS Tweaks
 
+## 可能有些过分的怀旧
+
+https://github.com/nfzerox/launchbad-revived
+
+## 绝对过分的怀旧
+
+https://github.com/nfzerox/BackToCatalina
+
 ## 去掉
 
 去掉 macOS Tahoe 以来莫名其妙的菜单栏图标
