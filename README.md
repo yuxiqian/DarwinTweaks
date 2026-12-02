@@ -9,6 +9,12 @@ https://github.com/nfzerox/launchbad-revived
 
 https://github.com/nfzerox/BackToCatalina
 
+## 恢复部分按住 Shift 减缓动画的功能
+
+```shell
+defaults write com.apple.dock slow-motion-allowed -bool true && killall Dock
+```
+
 ## 去掉
 
 去掉 macOS Tahoe 以来莫名其妙的菜单栏图标
