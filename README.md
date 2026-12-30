@@ -29,6 +29,8 @@ defaults write -g NSSegmentedControlUseLegacyContentInsets -bool true
 defaults write -g NSButtonUseLegacyAlignmentRectInsets -bool true
 defaults write -g NSBoxUseLegacyMetrics -bool true
 defaults write -g NSToolbarItemStandardItemsUseSymbolImages -bool false
+defaults write -g NSImageSubstituteSymbolImages -bool false
+defaults write -g NSCellUseLegacyFontSize -bool true
 ```
 
 ## 去掉
