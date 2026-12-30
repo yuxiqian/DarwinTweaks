@@ -15,6 +15,22 @@ https://github.com/nfzerox/BackToCatalina
 defaults write com.apple.dock slow-motion-allowed -bool true && killall Dock
 ```
 
+# 恢复一些前 Big Sur 时代的控件风格
+
+可惜有一点坏了
+
+```shell
+defaults write -g NSSliderModernStyleEnabled -bool false
+defaults write -g NSTableViewCanUseGoldenStyles -bool false
+defaults write -g NSSidebarUsesGoldenMetrics -bool false
+defaults write -g NSTableViewUseNewHeaderHeight -bool false
+defaults write -g NSToolbarCompatibilityExpansionMetrics -bool true
+defaults write -g NSSegmentedControlUseLegacyContentInsets -bool true
+defaults write -g NSButtonUseLegacyAlignmentRectInsets -bool true
+defaults write -g NSBoxUseLegacyMetrics -bool true
+defaults write -g NSToolbarItemStandardItemsUseSymbolImages -bool false
+```
+
 ## 去掉
 
 去掉 macOS Tahoe 以来莫名其妙的菜单栏图标
